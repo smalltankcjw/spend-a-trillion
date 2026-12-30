@@ -1,0 +1,418 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #faf9f5;
+  color: #191b18;
+  font:
+    16px "Pretendard Variable",
+    sans-serif;
+  letter-spacing: -0.03em;
+}
+button,
+input,
+select {
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+button,
+nav,
+nav strong,
+.label,
+.label span,
+.tools,
+.tools div,
+label,
+.step,
+.actions,
+.heading,
+.progress,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+button {
+  justify-content: center;
+  padding: 9px;
+  border-radius: 12px;
+  transition: 0.15s;
+}
+button:enabled:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.94);
+  background-color: #eee;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+svg {
+  width: 20px;
+  height: 20px;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #deded8;
+}
+nav,
+main {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+nav {
+  height: 76px;
+}
+nav strong {
+  margin-right: auto;
+  font-size: 24px;
+  font-weight: 950;
+}
+nav strong svg {
+  background: #ffda49;
+  width: 38px;
+  height: 38px;
+  padding: 6px;
+  border: 2px solid;
+  border-radius: 12px;
+}
+.bag,
+.active,
+.label span {
+  background: #191b18 !important;
+  color: white;
+}
+.bag {
+  padding: 11px 16px;
+  font-size: 14px;
+}
+.bag b {
+  color: #ffdc53;
+}
+section {
+  margin-top: 32px;
+  background: #ffda4b;
+  border: 2px solid;
+  border-radius: 25px;
+  box-shadow: 0 5px;
+  padding: 34px 5%;
+  position: relative;
+  overflow: hidden;
+}
+.cash,
+.coin {
+  position: absolute;
+  width: 25%;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%) rotate(-10deg);
+  filter: drop-shadow(0 10px 6px #91530025);
+}
+.coin {
+  width: 7%;
+  right: 29%;
+  top: 32%;
+  transform: translateY(-50%) rotate(24deg);
+}
+.label {
+  font-size: 18px;
+  font-weight: 800;
+  gap: 15px;
+}
+.label span {
+  font: bold 16px monospace;
+  border-radius: 22px;
+  padding: 7px 14px;
+}
+.label svg {
+  width: 17px;
+  height: 17px;
+}
+.urgent {
+  color: #ff8979 !important;
+}
+h1 {
+  font-size: clamp(30px, 5.2vw, 69px);
+  margin: 10px 0 21px;
+  letter-spacing: -0.055em;
+  font-weight: 900;
+}
+small {
+  font-size: 0.63em;
+  margin-left: 6px;
+}
+.progress {
+  width: 58%;
+  gap: 16px;
+  font-size: 14px;
+}
+.progress div {
+  flex: 1;
+  background: #fff6cb;
+  border: 2px solid;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.progress i {
+  display: block;
+  height: 10px;
+  background: #21231c;
+  transition: width 0.3s;
+}
+.hint {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 22px 0 34px;
+  color: #57584f;
+}
+.tools,
+.row {
+  justify-content: space-between;
+}
+.tools {
+  margin-bottom: 18px;
+}
+.tools button,
+.card {
+  background: white;
+  border: 1px solid #dedfd9;
+}
+.tools button {
+  border-radius: 30px;
+  padding: 11px 21px;
+  font-size: 15px;
+}
+.tools div {
+  overflow: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+label {
+  gap: 4px;
+  font-size: 14px;
+}
+label svg {
+  width: 16px;
+}
+article {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.card {
+  text-align: center;
+  border-radius: 20px;
+  position: relative;
+  padding: 20px;
+  box-shadow: 0 3px 0 #191b1809;
+}
+.card img {
+  width: 122px;
+  height: 122px;
+  object-fit: contain;
+  transition: 0.2s;
+}
+.card:hover img {
+  transform: scale(1.06);
+}
+h2 {
+  margin: 8px 0 6px;
+  font-size: 21px;
+}
+.card strong {
+  color: #107559;
+  font-size: 18px;
+}
+.step {
+  margin: 20px 0 9px;
+  border-radius: 11px;
+  background: #f5f5f2;
+}
+.step input {
+  width: 0;
+  flex: 1;
+  text-align: center;
+  cursor: text;
+}
+.step svg {
+  width: 17px;
+}
+.actions button,
+.ok {
+  background: #eeefeb;
+  flex: 1;
+  padding: 12px;
+}
+.actions button:last-child,
+.ok {
+  background: #ffda4b !important;
+  border: 1.5px solid #191b18;
+  box-shadow: 0 2px #191b18;
+}
+em {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #dcf9ea;
+  color: #12654b;
+  border-radius: 8px;
+  padding: 5px;
+  font: bold 12px sans-serif;
+  z-index: 1;
+}
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #777;
+  font-size: 13px;
+}
+dialog {
+  width: min(440px, 92%);
+  padding: 25px;
+  border: 2px solid;
+  border-radius: 22px;
+  line-height: 1.65;
+}
+dialog::backdrop {
+  background: #17181180;
+}
+.heading {
+  font-size: 22px;
+  font-weight: 850;
+}
+.heading button {
+  margin-left: auto;
+}
+.row {
+  border-top: 1px solid #eee;
+  padding: 10px 0;
+  font-size: 14px;
+}
+.ok {
+  width: 100%;
+  margin-top: 15px;
+}
+@media (max-width: 900px) {
+  article {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .tools button {
+    padding: 10px 14px;
+  }
+  .card {
+    padding: 14px;
+  }
+}
+@media (max-width: 700px) {
+  nav {
+    height: 62px;
+    gap: 2px;
+  }
+  nav strong {
+    font-size: 18px;
+    gap: 5px;
+  }
+  nav strong svg {
+    width: 30px;
+    height: 30px;
+    padding: 4px;
+  }
+  .bag {
+    font-size: 12px;
+    padding: 9px;
+    gap: 4px;
+  }
+  nav button {
+    padding: 6px;
+  }
+  article {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  section {
+    margin-top: 18px;
+    padding: 19px 5%;
+    border-radius: 18px;
+  }
+  .cash {
+    width: 22%;
+    top: 23%;
+    right: 3%;
+  }
+  .coin {
+    display: none;
+  }
+  h1 {
+    font-size: 8.2vw;
+    margin: 17px 0 12px;
+  }
+  .label {
+    font-size: 15px;
+  }
+  .label span {
+    font-size: 13px;
+    padding: 4px 9px;
+  }
+  .progress {
+    width: 100%;
+    font-size: 12px;
+  }
+  .progress i {
+    height: 7px;
+  }
+  .tools {
+    display: block;
+    margin-bottom: 10px;
+  }
+  .tools button {
+    font-size: 13px;
+    padding: 9px 13px;
+  }
+  .tools div {
+    gap: 5px;
+  }
+  label {
+    justify-content: flex-end;
+    margin-top: 12px;
+    font-size: 12px;
+  }
+  .hint {
+    font-size: 13px;
+    margin: 18px 0 23px;
+  }
+  .card {
+    padding: 11px 8px;
+    border-radius: 15px;
+  }
+  .card img {
+    width: 90px;
+    height: 90px;
+  }
+  h2 {
+    font-size: 16px;
+  }
+  .card strong {
+    font-size: 14px;
+  }
+  .step {
+    gap: 0;
+    margin: 12px 0 7px;
+  }
+  .step button {
+    padding: 7px;
+  }
+  .actions button {
+    font-size: 14px;
+    padding: 9px 3px;
+  }
+  .step input {
+    font-size: 14px;
+  }
+}
